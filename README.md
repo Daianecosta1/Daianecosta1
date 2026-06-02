@@ -2,7 +2,7 @@
 
 **`Desenvolvedora FullStack`**
 
-Me chamo Daiane Costa, tenho 39 anos e sou natural de São Paulo. Concluí o ensino médio em escola publica , fiz Bacharelado em Ciencia da Computação no Universidade Nove de Julho (UniNove). Atualmente, estou cursando Frot-end e back-end gratuito no YouTube propressor guanabara. Sou apaixonada por tecnologia.
+Me chamo Daiane Costa, tenho 39 anos e sou natural de São Paulo. Concluí o ensino médio em escola publica , fiz Bacharelado em Ciencia da Computação no Universidade Nove de Julho (UniNove). Atualmente, estou cursando Frot-end e back-end gratuito no YouTube professor guanabara.No momento estou a procura de um imprego na are de programador e desenvolvedor na area de tecnologia. Sou apaixonada por tecnologia.
    
 ### 🤖 Linguagens e Tecnologias
 
